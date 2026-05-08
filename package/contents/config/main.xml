@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="FlakeCount" type="Int">
+            <label>Number of snowflakes</label>
+            <default>150</default>
+            <min>10</min>
+            <max>500</max>
+        </entry>
+        <entry name="SnowColor" type="Color">
+            <label>Color of snowflakes</label>
+            <default>255,255,255</default>
+        </entry>
+        <entry name="FallSpeed" type="Double">
+            <label>Vertical fall speed multiplier</label>
+            <default>1.0</default>
+            <min>0.1</min>
+            <max>5.0</max>
+        </entry>
+        <entry name="WindSpeed" type="Double">
+            <label>Horizontal wind drift</label>
+            <default>0.3</default>
+            <min>-3.0</min>
+            <max>3.0</max>
+        </entry>
+        <entry name="BackgroundMode" type="Enum">
+            <label>Background source</label>
+            <choices>
+                <choice name="SolidColor"/>
+                <choice name="Image"/>
+            </choices>
+            <default>SolidColor</default>
+        </entry>
+        <entry name="BackgroundColor" type="Color">
+            <label>Background color</label>
+            <default>20,28,44</default>
+        </entry>
+        <entry name="BackgroundImage" type="Url">
+            <label>Background image path</label>
+            <default></default>
+        </entry>
+        <entry name="MaxFps" type="Int">
+            <label>Maximum frames per second (lower = less battery use)</label>
+            <default>60</default>
+            <min>15</min>
+            <max>120</max>
+        </entry>
+    </group>
+</kcfg>

@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "nealhardesty@yahoo.com",
+                "Name": "Neal Hardesty"
+            }
+        ],
+        "Category": "MovingImage",
+        "Description": "Animated falling snow over a configurable background. Battery-optimised: pauses when not visible and renders via a single GPU framebuffer.",
+        "Id": "com.github.nealhardesty.snow",
+        "License": "MIT",
+        "Name": "Snowfall",
+        "Version": "1.0.0",
+        "Website": "https://github.com/nealhardesty/ksnow"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
